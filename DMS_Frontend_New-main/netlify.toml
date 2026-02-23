@@ -1,0 +1,17 @@
+[[redirects]]
+  from = "/api/*"
+  to = "http://122.187.65.116:8000/api/:splat"
+  status = 200
+  force = true
+
+# Media files (images, uploads)
+[[redirects]]
+  from = "/media/*"
+  to = "http://122.187.65.116:8000/media/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
